@@ -31,6 +31,7 @@ programa {
 				// C - CREATE (Adicionar Itens ao Carrinho)
 				// ====================================================
        caso 1:
+       adicionar_produto()
 					limpa()
 					escreva("--- CATÁLOGO DE PRODUTOS ---\n")
 					escreva("1. Camisa Esportiva (Estoque: ", estoque_prod1, ") - R$ ", preco_prod1, "\n")
@@ -93,6 +94,7 @@ programa {
 				// R - READ (Visualizar o Carrinho)
 				// ====================================================
 				caso 2:
+        adicionar_produto()
 					limpa()
 					escreva("--- MEU CARRINHO DE COMPRAS ---\n")
 					se (qtd_carrinho_prod1 == 0 e qtd_carrinho_prod2 == 0 e qtd_carrinho_prod3 == 0)
@@ -125,6 +127,7 @@ programa {
 				// U - UPDATE (Atualizar Quantidade no Carrinho)
 				// ====================================================
 				caso 3:
+        adicionar_produto()
 					limpa()
 					escreva("--- ALTERAR QUANTIDADE NO CARRINHO ---\n")
 					escreva("1. Camisa Esportiva (No carrinho: ", qtd_carrinho_prod1, ")\n")
